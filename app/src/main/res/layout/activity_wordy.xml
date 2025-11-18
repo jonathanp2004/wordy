@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Wordy"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_gravity="center_horizontal"
+        android:paddingBottom="8dp" />
+
+    <Button
+        android:id="@+id/addWordButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Add Word" />
+
+    <LinearLayout
+        android:id="@+id/rowsContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:paddingTop="16dp"
+        android:paddingBottom="16dp">
+
+        <!-- Row 1 -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="4dp">
+
+            <TextView
+                android:id="@+id/tile_0_0"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@android:color/darker_gray"
+                android:layout_margin="4dp" />
+
+            <TextView
+                android:id="@+id/tile_0_1"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@android:color/darker_gray"
+                android:layout_margin="4dp" />
+
+            <TextView
+                android:id="@+id/tile_0_2"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@android:color/darker_gray"
+                android:layout_margin="4dp" />
+
+            <TextView
+                android:id="@+id/tile_0_3"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@android:color/darker_gray"
+                android:layout_margin="4dp" />
+
+            <TextView
+                android:id="@+id/tile_0_4"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@android:color/darker_gray"
+                android:layout_margin="4dp" />
+        </LinearLayout>
+
+        <!-- Row 2 -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="4dp">
+
+            <TextView
+                android:id="@+id/tile_1_0"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@android:color/darker_gray"
+                android:layout_margin="4dp" />
+
+            <TextView
+                android:id="@+id/tile_1_1"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@android:color/darker_gray"
+                android:layout_margin="4dp" />
+
+            <TextView
+                android:id="@+id/tile_1_2"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@android:color/darker_gray"
+                android:layout_margin="4dp" />
+
+            <TextView
+                android:id="@+id/tile_1_3"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@android:color/darker_gray"
+                android:layout_margin="4dp" />
+
+            <TextView
+                android:id="@+id/tile_1_4"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@android:color/darker_gray"
+                android:layout_margin="4dp" />
+        </LinearLayout>
+
+        <!-- Row 3 -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="4dp">
+
+            <TextView
+                android:id="@+id/tile_2_0"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@android:color/darker_gray"
+                android:layout_margin="4dp" />
+
+            <TextView
+                android:id="@+id/tile_2_1"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@android:color/darker_gray"
+                android:layout_margin="4dp" />
+
+            <TextView
+                android:id="@+id/tile_2_2"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@android:color/darker_gray"
+                android:layout_margin="4dp" />
+
+            <TextView
+                android:id="@+id/tile_2_3"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@android:color/darker_gray"
+                android:layout_margin="4dp" />
+
+            <TextView
+                android:id="@+id/tile_2_4"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@android:color/darker_gray"
+                android:layout_margin="4dp" />
+        </LinearLayout>
+
+        <!-- Row 4 -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="4dp">
+
+            <TextView
+                android:id="@+id/tile_3_0"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@android:color/darker_gray"
+                android:layout_margin="4dp" />
+
+            <TextView
+                android:id="@+id/tile_3_1"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@android:color/darker_gray"
+                android:layout_margin="4dp" />
+
+            <TextView
+                android:id="@+id/tile_3_2"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@android:color/darker_gray"
+                android:layout_margin="4dp" />
+
+            <TextView
+                android:id="@+id/tile_3_3"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@android:color/darker_gray"
+                android:layout_margin="4dp" />
+
+            <TextView
+                android:id="@+id/tile_3_4"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@android:color/darker_gray"
+                android:layout_margin="4dp" />
+        </LinearLayout>
+
+        <!-- Row 5 -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="4dp">
+
+            <TextView
+                android:id="@+id/tile_4_0"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@android:color/darker_gray"
+                android:layout_margin="4dp" />
+
+            <TextView
+                android:id="@+id/tile_4_1"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@android:color/darker_gray"
+                android:layout_margin="4dp" />
+
+            <TextView
+                android:id="@+id/tile_4_2"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@android:color/darker_gray"
+                android:layout_margin="4dp" />
+
+            <TextView
+                android:id="@+id/tile_4_3"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@android:color/darker_gray"
+                android:layout_margin="4dp" />
+
+            <TextView
+                android:id="@+id/tile_4_4"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@android:color/darker_gray"
+                android:layout_margin="4dp" />
+        </LinearLayout>
+
+        <!-- Row 6 -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="4dp">
+
+            <TextView
+                android:id="@+id/tile_5_0"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@android:color/darker_gray"
+                android:layout_margin="4dp" />
+
+            <TextView
+                android:id="@+id/tile_5_1"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@android:color/darker_gray"
+                android:layout_margin="4dp" />
+
+            <TextView
+                android:id="@+id/tile_5_2"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@android:color/darker_gray"
+                android:layout_margin="4dp" />
+
+            <TextView
+                android:id="@+id/tile_5_3"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@android:color/darker_gray"
+                android:layout_margin="4dp" />
+
+            <TextView
+                android:id="@+id/tile_5_4"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:background="@android:color/darker_gray"
+                android:layout_margin="4dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <EditText
+        android:id="@+id/guessInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter 5-letter guess"
+        android:inputType="textCapCharacters"
+        android:maxLength="5"
+        android:gravity="center"
+        android:padding="8dp" />
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingTop="8dp">
+
+        <Button
+            android:id="@+id/submitButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Submit" />
+
+        <Button
+            android:id="@+id/clearButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Clear"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp" />
+
+        <Button
+            android:id="@+id/restartButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Restart" />
+    </LinearLayout>
+
+</LinearLayout>

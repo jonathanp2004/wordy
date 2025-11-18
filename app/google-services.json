@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "344032668080",
+    "project_id": "wordy-b4eca",
+    "storage_bucket": "wordy-b4eca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:344032668080:android:28b630c139d23cb958ce75",
+        "android_client_info": {
+          "package_name": "com.example.wordy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYGr9vYmzHLwKRxWjyE5ptC47hamUeBGQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

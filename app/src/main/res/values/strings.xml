@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Wordy</string>
+    <string name="button_add_word">Add Word</string>
+
+    <string name="label_enter_word">Enter a 5-letter word:</string>
+    <string name="hint_word">e.g. cream</string>
+    <string name="button_add">Add</string>
+    <string name="button_cancel">Cancel</string>
+
+</resources>
